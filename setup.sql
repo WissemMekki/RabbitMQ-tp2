@@ -61,11 +61,11 @@ CREATE TABLE IF NOT EXISTS product_sales (
 );
 
 -- ── Verify ───────────────────────────────────────────────────
-SELECT 'BO1 (no region — routing key carries it):' AS info;
+
 SELECT * FROM bo1_db.product_sales;
 
-SELECT 'BO2 (no region — routing key carries it):' AS info;
+
 SELECT * FROM bo2_db.product_sales;
 
-SELECT 'HO (empty until sync runs):' AS info;
+
 SELECT * FROM ho_db.product_sales;
